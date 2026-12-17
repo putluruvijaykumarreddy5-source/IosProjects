@@ -3,3 +3,7 @@ xcuserdata/
 *.xcuserstate
 DerivedData/
 DailyProgress/BankManagementSystem.xcodeproj.zip
+
+.DS_Store
+xcuserdata/
+DerivedData/
