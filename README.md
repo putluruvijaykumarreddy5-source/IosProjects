@@ -1,94 +1,89 @@
 # iOS Development – Swift Projects
 
-Welcome to my iOS Development repository! This repository contains my daily Swift programming practice, iOS development concepts, and hands-on projects developed using Swift, SwiftUI, and SwiftData.
+Welcome to my iOS Development repository! This repository showcases my journey of learning iOS development through Swift programming, practical exercises, and hands-on application development using Apple's frameworks.
 
 ## About Me
 
-I am learning iOS Development with a focus on Swift and Apple's development frameworks. My goal is to become a professional iOS Developer by building practical applications and improving my programming skills.
+I am an aspiring iOS Developer passionate about building iOS applications using Swift and Apple's development technologies. I focus on strengthening my programming fundamentals, understanding iOS architecture, and developing practical applications.
 
-## Technologies Used
+## Technologies & Tools
 
-- Swift
-- SwiftUI
-- SwiftData
-- Xcode
-- Git & GitHub
-
-## Repository Structure
-
-```text
-IosProjects/
-│
-├── DailyProgress/
-│   ├── Demo/
-│   │   └── BankAccountManagement/
-│   └── README.md
-│
-├── ScoreKeeper/
-│   ├── ScoreKeeper.xcodeproj/
-│   └── ScoreKeeper/
-│
-├── SwiftDataFirst/
-│   ├── SwiftDataFirst.xcodeproj/
-│   └── SwiftDataFirst/
-│
-└── TaskManager/
-    ├── TaskManager.xcodeproj/
-    └── TaskManager/
-        ├── Models/
-        └── Views/
-```
+- **Programming Language:** Swift
+- **UI Frameworks:** SwiftUI, UIKit
+- **Data Persistence:** SwiftData
+- **IDE:** Xcode
+- **API Integration:** REST APIs
+- **Version Control:** Git & GitHub
 
 ## Projects
 
-### 1. Bank Account Management System
-- Created using Swift.
-- Implemented object-oriented programming concepts.
-- Account creation and balance management.
-- Deposit and withdrawal operations.
-- Transaction management and transaction history.
+### 1. UserFormCRUD
+- Developed using Swift and SwiftUI.
+- Implemented user data management.
+- Integrated API communication.
+- Used MVVM architecture.
+- Organized application logic using Models, Views, ViewModels, and API Services.
 
-### 2. ScoreKeeper
+### 2. Today1
+- Developed using Swift and UIKit.
+- Practiced UICollectionView and list-based layouts.
+- Implemented a Reminder data model.
+- Worked with UICollectionViewDiffableDataSource.
+- Explored UICollectionViewCompositionalLayout.
+
+### 3. Bank Account Management System
+- Developed using Swift.
+- Practiced object-oriented programming concepts.
+- Implemented account creation and balance management.
+- Practiced deposit and withdrawal operations.
+- Worked with transaction management.
+
+### 4. ScoreKeeper
 - Developed using SwiftUI.
-- Player score management.
-- Interactive user interface.
+- Practiced interactive user interfaces.
+- Implemented player score management.
 
-### 3. SwiftDataFirst
-- Introduction to SwiftData.
-- Model creation and data persistence.
-- Learning how to store and manage application data.
+### 5. SwiftDataFirst
+- Explored SwiftData fundamentals.
+- Practiced model creation and data persistence.
+- Learned how to store and manage application data.
 
-### 4. TaskManager
+### 6. TaskManager
 - Developed using SwiftUI and SwiftData.
-- Add and manage tasks.
-- View task details.
-- Mark tasks as completed.
-- Organize tasks using a structured project architecture.
+- Practiced task creation and management.
+- Implemented task completion functionality.
+- Explored application architecture and data persistence.
 
-## Learning Progress
+## Swift Learning Progress
 
-- Swift Fundamentals
-- Variables and Data Types
-- Conditional Statements and Loops
+- Swift Syntax, Variables and Constants
+- Data Types and Type Conversion
+- Operators and Control Flow
 - Functions and Closures
 - Arrays, Sets and Dictionaries
 - Structures and Classes
+- Properties and Initializers
 - Optionals and Error Handling
 - Enums and Protocols
 - Extensions
+- Object-Oriented Programming
 - SwiftUI Fundamentals
-- SwiftData Fundamentals
-- Building iOS Applications
+- UIKit Fundamentals
+- SwiftData and Data Persistence
+- REST API Integration
+- MVVM Architecture
+- Collection Views and List Layouts
 
 ## Development Environment
 
-- IDE: Xcode
-- Language: Swift
-- Platform: iOS
-- Version Control: Git and GitHub
+- **IDE:** Xcode
+- **Language:** Swift
+- **Platform:** iOS
+- **Frameworks:** SwiftUI, UIKit, SwiftData
+- **Version Control:** Git and GitHub
 
-## Purpose
+## Repository Purpose
 
-This repository documents my continuous learning journey in iOS Development. I will regularly update it with new concepts, coding exercises, and practical projects.
+This repository serves as a record of my continuous learning and practical development in iOS programming. I regularly add coding exercises, explore new concepts, and build applications to improve my technical skills.
 
-**Learning, Practicing, and Building Every Day!**
+**Learning • Practicing • Building • Improving**
